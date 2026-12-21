@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "author": "LED Matrix Project",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0.6, "left": -0.6, "attrs": {} },
+    {
+      "type": "wokwi-max7219-matrix",
+      "id": "matrix1",
+      "top": -162.6,
+      "left": -15.39,
+      "attrs": { "chain": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 236.6,
+      "left": 19.2,
+      "attrs": { "color": "green" }
+    },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 229.1, "left": 124.6, "attrs": {} }
+  ],
+  "connections": [
+    [ "matrix1:VCC", "uno:5V", "red", [] ],
+    [ "matrix1:GND", "uno:GND.1", "black", [ "h9.3" ] ],
+    [ "matrix1:DIN", "uno:12", "green", [] ],
+    [ "matrix1:CS", "uno:10", "orange", [] ],
+    [ "matrix1:CLK", "uno:11", "blue", [] ],
+    [ "btn1:1.l", "uno:2", "gold", [] ],
+    [ "btn1:2.l", "uno:GND.2", "black", [] ],
+    [ "pot1:VCC", "uno:5V", "red", [] ],
+    [ "pot1:GND", "uno:GND.3", "black", [] ],
+    [ "pot1:SIG", "uno:A0", "purple", [] ]
+  ],
+  "dependencies": {}
+}
