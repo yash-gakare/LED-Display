@@ -6,7 +6,7 @@ This project shows letters, pictures and live data on an 8x8 LED matrix using an
 
 A push button changes the display mode. A potentiometer gives analog data, which is shown as a bar graph on the matrix.
 
-**Wokwi simulation link:** <paste your Wokwi link here>
+**Wokwi simulation link:** (https://wokwi.com/projects/484015708600846337)
 
 ## Aim
 To learn LED matrix programming and to display data (text, pictures and sensor values) on the matrix.
