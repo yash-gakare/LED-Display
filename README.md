@@ -47,7 +47,6 @@ Library used: **LedControl**
 | Potentiometer VCC | 5V |
 | Potentiometer GND | GND |
 
-![Circuit diagram](docs/circuit.png)
 
 ## How the Code Works
 - The LedControl library talks to the MAX7219 chip.
@@ -83,7 +82,6 @@ The letters first appeared mirrored in the simulator. I fixed this by adding a `
 ## Files in this Repository
 - `sketch.ino`: Arduino code
 - `diagram.json`: Wokwi circuit
-- `docs/`: screenshots, circuit picture and demo video
 - `README.md`: this file
 
 ## Conclusion
